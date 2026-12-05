@@ -1,0 +1,66 @@
+{
+  "sessions": [
+    {
+      "id": "first-aid",
+      "title": "First aid training",
+      "date": "2025-10-18",
+      "place": "Hounna Centre, Al Khalwat",
+      "audience": "Women from the Hasbaya region",
+      "partner": "Lebanese Red Cross, with the Mediterranean Women's Fund",
+      "photo": "img/first-aid.jpg",
+      "alt": "Lebanese Red Cross trainer leading a first aid session",
+      "description": "Practical first aid skills for women, delivered with the Lebanese Red Cross."
+    },
+    {
+      "id": "art-therapy",
+      "title": "A Journey Within Through Art Therapy",
+      "date": "2025-09-21",
+      "place": "Al Khalwat",
+      "audience": "Women",
+      "partner": "Dr. Dalal Halabi, Mediterranean Women's Fund",
+      "photo": "",
+      "description": "A safe, creative space for self-discovery and emotional healing through art."
+    },
+    {
+      "id": "rights",
+      "title": "Women's human rights in Lebanese legislation",
+      "date": "2025-05-18",
+      "place": "Al Khalwat",
+      "audience": "Women and young women",
+      "partner": "Legal expert Jumana Merhi, Equality Now",
+      "photo": "img/rights-training.jpg",
+      "alt": "Participants at the women's rights training",
+      "description": "Women's rights under Lebanese law, including personal status laws, and how to claim them."
+    },
+    {
+      "id": "psea",
+      "title": "Engaging with Communities: Preventing Sexual Exploitation and Abuse",
+      "date": "2025-03-02",
+      "place": "Hounna Centre, Al Khalwat",
+      "audience": "12 women trainees, then displaced families in Hasbaya",
+      "partner": "UNICEF and the Syndicate of Social Workers",
+      "photo": "",
+      "description": "Training on dignified services and protection mechanisms against violence, exploitation and abuse."
+    },
+    {
+      "id": "art-psychosocial",
+      "title": "Art-based psychosocial support for displaced women",
+      "date": "2024-12-14",
+      "place": "Kfeir Secondary School shelter",
+      "audience": "Displaced women, with activities for their children",
+      "partner": "Urgent Action Fund for Feminist Activism",
+      "photo": "",
+      "description": "Restoring hope after trauma, encouraging emotional expression and building resilience."
+    },
+    {
+      "id": "pfa-children",
+      "title": "Psychological first aid for displaced children",
+      "date": "2024-10-30",
+      "place": "Al Binnay",
+      "audience": "Hounna volunteers and volunteers from host schools",
+      "partner": "Right to Play; venue by Rabita Thakafiya",
+      "photo": "",
+      "description": "Two-day training on psychological first aid and psychosocial support for displaced children."
+    }
+  ]
+}

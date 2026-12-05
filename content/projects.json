@@ -1,0 +1,128 @@
+{
+  "projects": [
+    {
+      "id": "empower-her-journey",
+      "title": "Empower Her Journey: Young Women Shaping the Future of Rural Tourism",
+      "status": "Completed",
+      "period": "Nov 2025 – Nov 2026",
+      "place": "Al Kfeir, Al Khalwat and Hasbaya villages",
+      "funder": "Al Madad Foundation",
+      "photo": "img/mouneh.jpg",
+      "alt": "Hounna team with mouneh boxes for displaced women",
+      "summary": "Training young women to turn their villages, food and traditions into rural tourism, led by Dr. Omar Abi Ali, Sara Nasralla and mountain climber Hamada Malaeb.",
+      "objectives": [
+        "Build young women's skills in rural tourism",
+        "Promote local food, crafts and hospitality",
+        "Strengthen women's voice in their communities"
+      ],
+      "activities": [
+        "Two-day trainings in Al Kfeir and Al Khalwat",
+        "Field and storytelling sessions",
+        "Final phase adapted to the emergency: traditional mouneh boxes for displaced women"
+      ],
+      "achievements": [
+        "More than 50 women joined the final sessions",
+        "Women developed visions for tourism in their villages",
+        "Mouneh boxes delivered to displaced women"
+      ]
+    },
+    {
+      "id": "women-in-war",
+      "title": "Women in War and Emergencies",
+      "status": "Ongoing",
+      "period": "2025 – present",
+      "place": "Hasbaya region and Hebbariyeh",
+      "funder": "Mediterranean Women's Fund",
+      "photo": "img/art-therapy.jpg",
+      "alt": "Women at an art therapy workshop",
+      "summary": "Support for women facing war and displacement: wellbeing, practical skills, solidarity visits and a community library.",
+      "objectives": [
+        "Support women's mental health and resilience",
+        "Equip women with life-saving skills",
+        "Keep cultural spaces open for families"
+      ],
+      "activities": [
+        "Art therapy workshops with Dr. Dalal Halabi",
+        "First aid training with the Lebanese Red Cross",
+        "Library activities and Library Summer",
+        "Field visits to reception centres in Kfeir, Ain Qinia, Hasbaya and Ain Jarfa"
+      ],
+      "achievements": [
+        "Closing event in Hebbariyeh, October 2025",
+        "Eid and Mother's Day solidarity visits to displaced women, March 2026"
+      ]
+    },
+    {
+      "id": "treasures-of-hermon",
+      "title": "Treasures of Hermon (Kunuz Hermon)",
+      "status": "Completed",
+      "period": "2024 – June 2025",
+      "place": "Al Khalwat, Al Kfeir and Mimes",
+      "funder": "Mediterranean Women's Fund",
+      "photo": "img/hermon-treasures.jpg",
+      "alt": "Treasures of Hermon participants in the Kfeir pine forest",
+      "summary": "A rural tourism project highlighting the heritage of the Hermon villages, coordinated by Nadine Abou Saad with trainer Omar Abou Ali.",
+      "objectives": [
+        "Showcase the natural and cultural treasures of the Hermon region",
+        "Open new income paths for women"
+      ],
+      "activities": [
+        "Trainings with local women",
+        "Partnership with the Women's Empowerment Support Association (Kfeir) and Mink El Hayet (Mimes)",
+        "Closing tour of Kfeir and a traditional breakfast in the pine forest"
+      ],
+      "achievements": [
+        "Laid the groundwork for the Empower Her Journey project",
+        "Built a network of women's associations across three villages"
+      ]
+    },
+    {
+      "id": "hounna-hona",
+      "title": "Hounna Hona: Emergency Response to Displacement",
+      "status": "Completed",
+      "period": "Oct – Dec 2024",
+      "place": "Shelters in Hasbaya, Kfeir, Ain Qinia and Baissour",
+      "funder": "Friends of Hounna, Urgent Action Fund for Feminist Activism, Mediterranean Women's Fund",
+      "photo": "img/relief-kits.jpg",
+      "alt": "Relief kits being delivered up the stairs of a shelter",
+      "summary": "During the 2024 war we stood with displaced women and families in the shelters of our region.",
+      "objectives": [
+        "Meet urgent needs of displaced women and children",
+        "Offer psychosocial support during displacement"
+      ],
+      "activities": [
+        "Needs assessments in shelters",
+        "Distribution of hygiene and women's care kits",
+        "Art-based psychosocial sessions and children's activities"
+      ],
+      "achievements": [
+        "More than 300 families supported across 11 shelters",
+        "83 women's care kits distributed in one tour",
+        "Collaboration with the Cultural and Sports Association of Baissour, Under One Roof and the Sustainability Association"
+      ]
+    },
+    {
+      "id": "literature-arts",
+      "title": "Literature and Arts in Times of War",
+      "status": "Completed",
+      "period": "Dec 2024 – Apr 2025",
+      "place": "Hasbaya region",
+      "funder": "Urgent Action Fund for Feminist Activism",
+      "photo": "img/art-psychosocial.jpg",
+      "alt": "Women painting during an art-based support session",
+      "summary": "Documenting women's experiences of the war on Lebanon through their own writing and art, from a feminist perspective.",
+      "objectives": [
+        "Preserve women's collective memory of the war",
+        "Give women space for creative expression"
+      ],
+      "activities": [
+        "Writing and art workshops",
+        "Soap-making training with Ghiwa Abou Ibrahim",
+        "Publication of a booklet of testimonies"
+      ],
+      "achievements": [
+        "Booklet published in April 2025 with ten women contributors"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "areas": [
+    {
+      "title": "Economic empowerment and livelihoods",
+      "description": "Skills, rural tourism and local products that help women earn an income and stay on their land.",
+      "example": "Empower Her Journey, Treasures of Hermon, soap-making",
+      "icon": "leaf"
+    },
+    {
+      "title": "Psychosocial support and wellbeing",
+      "description": "Safe, creative spaces for healing after trauma, including art therapy and psychosocial support sessions.",
+      "example": "Art therapy with Dr. Dalal Halabi",
+      "icon": "heart"
+    },
+    {
+      "title": "Women's rights and legal awareness",
+      "description": "Knowing our rights under Lebanese law, including personal status laws, and how to claim them.",
+      "example": "Training with Equality Now",
+      "icon": "scale"
+    },
+    {
+      "title": "Protection and prevention of abuse",
+      "description": "Training on protection from violence, sexual exploitation and abuse, and on dignified services.",
+      "example": "PSEA training with UNICEF",
+      "icon": "shield"
+    },
+    {
+      "title": "Emergency response and solidarity",
+      "description": "Needs assessments, hygiene kits and essentials for displaced women and families in shelters.",
+      "example": "300+ families across 11 shelters in 2024",
+      "icon": "hands"
+    },
+    {
+      "title": "Culture, arts and collective memory",
+      "description": "A community library, art festivals and documenting women's stories from a feminist perspective.",
+      "example": "Literature and Arts in Times of War booklet",
+      "icon": "book"
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+# Hounna Lil Tamkeen: website editor settings (Sveltia CMS)
+# Fill in the GitHub repository on the 'repo' line below.
+# Until the Cloudflare login helper exists, sign in with 'Sign In with Token' (a GitHub personal access token).
+
+backend:
+  name: github
+  repo: mouradachkar/hounna-website
+  branch: main
+  # base_url: https://FILL-IN.workers.dev        # turn on at launch: the Cloudflare login helper URL
+  commit_messages:
+    create: "Add {{collection}} “{{slug}}”"
+    update: "Update {{collection}} “{{slug}}”"
+    delete: "Delete {{collection}} “{{slug}}”"
+    uploadMedia: "Upload “{{path}}”"
+    deleteMedia: "Delete “{{path}}”"
+
+site_url: https://practical-aqua-chinchilla.65-86-32-83.cpanel.site   # temporary domain; change when the final domain is ready
+display_url: https://practical-aqua-chinchilla.65-86-32-83.cpanel.site
+
+media_folder: img/uploads
+public_folder: /img/uploads
+
+collections:
+  - name: content
+    label: Website content
+    editor: { preview: false }
+    files:
+
+      - name: projects
+        label: Projects
+        file: content/projects.json
+        fields:
+          - name: projects
+            label: Projects
+            label_singular: Project
+            widget: list
+            summary: "{{fields.title}} ({{fields.status}})"
+            add_to_top: true
+            fields:
+              - { name: title, label: Title, widget: string }
+              - { name: id, label: Web address name, widget: string, pattern: ["^[a-z0-9-]+$", "Small letters, numbers and dashes only, e.g. safe-spaces-2027"], hint: "Short name used in links, e.g. safe-spaces-2027. Do not change it once published." }
+              - { name: status, label: Status, widget: select, options: [Ongoing, Completed], default: Ongoing }
+              - { name: period, label: Period, widget: string, hint: "e.g. Jan 2027 – Dec 2027" }
+              - { name: place, label: Place, widget: string, required: false }
+              - { name: funder, label: Supported by, widget: string, required: false }
+              - { name: photo, label: Photo, widget: image, required: false }
+              - { name: alt, label: Photo description, widget: string, required: false, hint: "What the photo shows, for blind visitors and Google." }
+              - { name: summary, label: Summary, widget: text }
+              - { name: objectives, label: Objectives, widget: list, field: { name: item, label: Objective, widget: string } }
+              - { name: activities, label: Activities, widget: list, field: { name: item, label: Activity, widget: string } }
+              - { name: achievements, label: Achievements, widget: list, required: false, field: { name: item, label: Achievement, widget: string } }
+
+      - name: sessions
+        label: Awareness sessions
+        file: content/sessions.json
+        fields:
+          - name: sessions
+            label: Awareness sessions
+            label_singular: Session
+            widget: list
+            summary: "{{fields.title}} ({{fields.date}})"
+            add_to_top: true
+            fields:
+              - { name: title, label: Title, widget: string }
+              - { name: id, label: Web address name, widget: string, pattern: ["^[a-z0-9-]+$", "Small letters, numbers and dashes only"], hint: "Short name used in links, e.g. rights-training-2027." }
+              - { name: date, label: Date, widget: datetime, type: date, date_format: "DD/MM/YYYY", format: "YYYY-MM-DD", time_format: false }
+              - { name: place, label: Place, widget: string }
+              - { name: audience, label: Who it was for, widget: string }
+              - { name: partner, label: With (trainer or partner), widget: string, required: false }
+              - { name: description, label: Description, widget: text }
+              - { name: photo, label: Photo, widget: image, required: false }
+              - { name: alt, label: Photo description, widget: string, required: false }
+
+      - name: donors
+        label: Donors
+        file: content/donors.json
+        fields:
+          - name: donors
+            label: Donors
+            label_singular: Donor
+            widget: list
+            summary: "{{fields.name}}"
+            fields:
+              - { name: name, label: Name, widget: string }
+              - { name: other_name, label: Other name, widget: string, required: false, hint: "e.g. the name in French or Arabic" }
+              - { name: years, label: Years of support, widget: string, required: false, hint: "e.g. 2024 – 2026" }
+              - { name: description, label: Description, widget: text }
+              - { name: logo, label: Logo, widget: image, required: false }
+              - { name: projects, label: Projects they supported, widget: relation, collection: content, file: projects, value_field: "projects.*.id", search_fields: ["projects.*.title"], display_fields: ["projects.*.title"], multiple: true, required: false }
+              - { name: sessions, label: Sessions they supported, widget: relation, collection: content, file: sessions, value_field: "sessions.*.id", search_fields: ["sessions.*.title"], display_fields: ["sessions.*.title"], multiple: true, required: false }
+
+      - name: partners
+        label: Partners
+        file: content/partners.json
+        fields:
+          - name: partners
+            label: Partners
+            label_singular: Partner
+            widget: list
+            summary: "{{fields.name}} ({{fields.group}})"
+            fields:
+              - { name: group, label: Group, widget: select, options: ["Local associations", "Training and technical partners"] }
+              - { name: name, label: Name, widget: string }
+              - { name: description, label: Description, widget: text }
+              - { name: logo, label: Logo, widget: image, required: false }
+              - { name: projects, label: Projects together, widget: relation, collection: content, file: projects, value_field: "projects.*.id", search_fields: ["projects.*.title"], display_fields: ["projects.*.title"], multiple: true, required: false }
+              - { name: sessions, label: Sessions together, widget: relation, collection: content, file: sessions, value_field: "sessions.*.id", search_fields: ["sessions.*.title"], display_fields: ["sessions.*.title"], multiple: true, required: false }
+
+      - name: areas
+        label: Areas of intervention
+        file: content/areas.json
+        fields:
+          - name: areas
+            label: Areas
+            label_singular: Area
+            widget: list
+            summary: "{{fields.title}}"
+            fields:
+              - { name: title, label: Title, widget: string }
+              - { name: description, label: Description, widget: text }
+              - { name: example, label: Example, widget: string, required: false }
+              - { name: icon, label: Icon, widget: select, options: [leaf, heart, scale, shield, hands, book] }
+
+      - name: settings
+        label: Contact details
+        file: content/settings.json
+        fields:
+          - { name: email, label: Email, widget: string }
+          - { name: phone, label: Phone or WhatsApp, widget: string }
+          - { name: facebook, label: Facebook page link, widget: string, required: false }
+          - { name: form_endpoint, label: Contact form address, widget: string, required: false, hint: "Leave empty unless your web developer gives you one." }
+          - { name: sampleContact, label: Show the 'sample values' note, widget: boolean, default: false }

@@ -1,0 +1,76 @@
+{
+  "partners": [
+    {
+      "group": "Local associations",
+      "name": "Cultural and Sports Association of Baissour",
+      "description": "Hosted and served displaced families with us during the 2024 war.",
+      "projects": [
+        "hounna-hona"
+      ],
+      "sessions": []
+    },
+    {
+      "group": "Local associations",
+      "name": "Women's Empowerment Support Association, Kfeir",
+      "description": "Co-implemented Treasures of Hermon in Kfeir.",
+      "projects": [
+        "treasures-of-hermon"
+      ],
+      "sessions": []
+    },
+    {
+      "group": "Local associations",
+      "name": "Mink El Hayet Association, Mimes",
+      "description": "Co-implemented Treasures of Hermon in Mimes.",
+      "projects": [
+        "treasures-of-hermon"
+      ],
+      "sessions": []
+    },
+    {
+      "group": "Local associations",
+      "name": "Under One Roof initiative and Sustainability Association",
+      "description": "Partners in distributing hygiene kits in shelters.",
+      "projects": [
+        "hounna-hona"
+      ],
+      "sessions": []
+    },
+    {
+      "group": "Local associations",
+      "name": "Rabita Thakafiya, Binnay",
+      "description": "Provided the venue for our training on psychological first aid.",
+      "projects": [],
+      "sessions": [
+        "pfa-children"
+      ]
+    },
+    {
+      "group": "Training and technical partners",
+      "name": "Lebanese Red Cross",
+      "description": "Delivered first aid training for women.",
+      "projects": [],
+      "sessions": [
+        "first-aid"
+      ]
+    },
+    {
+      "group": "Training and technical partners",
+      "name": "Right to Play",
+      "description": "Trained our volunteers in psychological first aid for children.",
+      "projects": [],
+      "sessions": [
+        "pfa-children"
+      ]
+    },
+    {
+      "group": "Training and technical partners",
+      "name": "Syndicate of Social Workers",
+      "description": "Partner in the protection and PSEA training.",
+      "projects": [],
+      "sessions": [
+        "psea"
+      ]
+    }
+  ]
+}
