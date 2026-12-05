@@ -41,3 +41,6 @@ Point the final domain to the same folder (or a new FTP account and `FTP_DIR`), 
 ## Contact form
 By default the form opens the visitor's email app. To receive messages directly, create a free form at
 Formspree (or similar) and paste its address into Contact details > Contact form address in the editor.
+
+## Changing the design files
+After editing `style.css` or `site.js`, raise the `?v=` number where the four pages link to them, so browsers load the new version instead of a cached one.
