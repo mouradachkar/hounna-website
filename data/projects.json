@@ -10,6 +10,16 @@
       "funder": "Mediterranean Women's Fund",
       "photo": "/img/uploads/art-therapy.jpg",
       "alt": "Women at an art therapy workshop",
+      "gallery": [
+        {
+          "image": "/img/uploads/first-aid.jpg",
+          "caption": "First aid training with the Lebanese Red Cross, October 2025"
+        },
+        {
+          "image": "/img/uploads/eid-sweets.jpg",
+          "caption": "Eid and Mother's Day sweets for displaced women, March 2026"
+        }
+      ],
       "summary": "Support for women facing war and displacement: wellbeing, practical skills, solidarity visits and a community library.",
       "objectives": [
         "Support women's mental health and resilience",
@@ -37,6 +47,7 @@
       "funder": "Al Madad Foundation",
       "photo": "/img/uploads/mouneh.jpg",
       "alt": "Hounna team with mouneh boxes for displaced women",
+      "gallery": [],
       "summary": "Training young women to turn their villages, food and traditions into rural tourism, led by Dr. Omar Abi Ali, Sara Nasralla and mountain climber Hamada Malaeb.",
       "objectives": [
         "Build young women's skills in rural tourism",
@@ -64,6 +75,7 @@
       "funder": "Urgent Action Fund for Feminist Activism",
       "photo": "/img/uploads/art-psychosocial.jpg",
       "alt": "Women painting during an art-based support session",
+      "gallery": [],
       "summary": "Documenting women's experiences of the war on Lebanon through their own writing and art, from a feminist perspective.",
       "objectives": [
         "Preserve women's collective memory of the war",
@@ -88,6 +100,12 @@
       "funder": "Friends of Hounna, Urgent Action Fund for Feminist Activism, Mediterranean Women's Fund",
       "photo": "/img/uploads/relief-kits.jpg",
       "alt": "Relief kits being delivered up the stairs of a shelter",
+      "gallery": [
+        {
+          "image": "/img/uploads/art-psychosocial.jpg",
+          "caption": "Art-based psychosocial support at the Kfeir Secondary School shelter, December 2024"
+        }
+      ],
       "summary": "During the 2024 war we stood with displaced women and families in the shelters of our region.",
       "objectives": [
         "Meet urgent needs of displaced women and children",
@@ -114,6 +132,7 @@
       "funder": "Mediterranean Women's Fund",
       "photo": "/img/uploads/hermon-treasures.jpg",
       "alt": "Treasures of Hermon participants in the Kfeir pine forest",
+      "gallery": [],
       "summary": "A rural tourism project highlighting the heritage of the Hermon villages, coordinated by Nadine Abou Saad with trainer Omar Abou Ali.",
       "objectives": [
         "Showcase the natural and cultural treasures of the Hermon region",

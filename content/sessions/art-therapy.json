@@ -4,7 +4,9 @@
   "place": "Al Khalwat",
   "audience": "Women",
   "partner": "Dr. Dalal Halabi, Mediterranean Women's Fund",
+  "hidden": false,
   "description": "A safe, creative space for self-discovery and emotional healing through art.",
   "photo": "",
-  "alt": ""
+  "alt": "",
+  "gallery": []
 }

@@ -31,7 +31,7 @@ cd $HOME/repositories/hounna-website && /usr/local/cpanel/3rdparty/bin/git fetch
 The copy command lives on the server, not in this repository, so nothing committed here can run commands on the hosting account.
 
 ## Editor sign-in
-- Now: open `/admin` on the GitHub Pages copy and use "Sign In with Token" (fine-grained token, this repository only, Contents: Read and write).
+- Now: open `/admin` on the GitHub Pages copy and use "Sign In with Token" (fine-grained token, this repository only, **Contents** and **Pull requests**: Read and write).
 - At launch: set up the Cloudflare login helper (https://github.com/sveltia/sveltia-cms-auth), put its address in `base_url` in `admin/config.yml`, and add each team member as a collaborator so they can "Sign in with GitHub".
 
 ## Moving to the final domain
@@ -44,3 +44,9 @@ Formspree (or similar) and paste its address into Contact details > Contact form
 
 ## Changing the design files
 After editing `style.css` or `site.js`, raise the `?v=` number where the four pages link to them, so browsers load the new version instead of a cached one.
+
+## Working in the editor
+- **Drafts:** new entries and changes are saved as drafts first (on a separate branch). Move them to *In review* and *Ready*, then **Publish** to put them on the website.
+- **Hide from website:** keeps an entry in the editor but takes it off the website.
+- **Photos:** uploads are shrunk to 1800 px and converted to WebP automatically. Projects and sessions have a main photo plus an optional gallery.
+- **Preview:** the panel beside each form shows the card as it will look on the website (`admin/preview.js`).

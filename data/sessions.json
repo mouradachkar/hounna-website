@@ -9,7 +9,8 @@
       "partner": "Lebanese Red Cross, with the Mediterranean Women's Fund",
       "description": "Practical first aid skills for women, delivered with the Lebanese Red Cross.",
       "photo": "/img/uploads/first-aid.jpg",
-      "alt": "Lebanese Red Cross trainer leading a first aid session"
+      "alt": "Lebanese Red Cross trainer leading a first aid session",
+      "gallery": []
     },
     {
       "id": "art-therapy",
@@ -20,7 +21,8 @@
       "partner": "Dr. Dalal Halabi, Mediterranean Women's Fund",
       "description": "A safe, creative space for self-discovery and emotional healing through art.",
       "photo": "",
-      "alt": ""
+      "alt": "",
+      "gallery": []
     },
     {
       "id": "rights",
@@ -31,7 +33,8 @@
       "partner": "Legal expert Jumana Merhi, Equality Now",
       "description": "Women's rights under Lebanese law, including personal status laws, and how to claim them.",
       "photo": "/img/uploads/rights-training.jpg",
-      "alt": "Participants at the women's rights training"
+      "alt": "Participants at the women's rights training",
+      "gallery": []
     },
     {
       "id": "psea",
@@ -42,7 +45,8 @@
       "partner": "UNICEF and the Syndicate of Social Workers",
       "description": "Training on dignified services and protection mechanisms against violence, exploitation and abuse.",
       "photo": "",
-      "alt": ""
+      "alt": "",
+      "gallery": []
     },
     {
       "id": "art-psychosocial",
@@ -53,7 +57,8 @@
       "partner": "Urgent Action Fund for Feminist Activism",
       "description": "Restoring hope after trauma, encouraging emotional expression and building resilience.",
       "photo": "",
-      "alt": ""
+      "alt": "",
+      "gallery": []
     },
     {
       "id": "pfa-children",
@@ -64,7 +69,8 @@
       "partner": "Right to Play; venue by Rabita Thakafiya",
       "description": "Two-day training on psychological first aid and psychosocial support for displaced children.",
       "photo": "",
-      "alt": ""
+      "alt": "",
+      "gallery": []
     }
   ]
 }

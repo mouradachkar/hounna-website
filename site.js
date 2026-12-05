@@ -58,6 +58,15 @@
     .catch(() => document.querySelectorAll("[data-needs-content]").forEach(el => { el.innerHTML = '<p class="note">This section could not load. Please refresh the page.</p>'; }));
 
   function draw(SITE, AREAS, PROJECTS, SESSIONS, DONORS, PARTNERS) {
+    /* photo galleries: main photo + extra photos, opened in a full-screen viewer */
+    const GAL = {};
+    const galSet = (id, main, alt, gallery) => {
+      GAL[id] = [main ? { src: img(main), cap: alt || "" } : null, ...arr(gallery).map(g => g && g.image ? { src: img(g.image), cap: g.caption || "" } : null)].filter(Boolean);
+      return GAL[id];
+    };
+    const zoom = (id, k, label) => `data-lb="${esc(id)}" data-i="${k}" role="button" tabindex="0" aria-label="${esc(label)}"`;
+    const strip = (id, title) => { const g = GAL[id] || []; const start = g.length && g[0] ? 1 : 0;
+      return g.length > 1 ? `<div class="gal" aria-label="More photos">${g.slice(start).map((x, k) => `<span class="gthumb" ${zoom(id, k + start, "Open photo " + (k + start + 1) + " of " + g.length + ": " + title)}><img src="${esc(x.src)}" alt="${esc(x.cap)}" loading="lazy"></span>`).join("")}<span class="gcount">${g.length} photos</span></div>` : ""; };
     const byId = Object.fromEntries([...PROJECTS.map(p => [p.id, String(p.title).split(":")[0]]), ...SESSIONS.map(s => [s.id, s.title])]);
 
     if ($("areaGrid")) $("areaGrid").innerHTML = AREAS.map(a =>
@@ -72,13 +81,14 @@
       const show = f => {
         $("projList").innerHTML = PROJECTS.map((p, i) => ({p, i})).filter(({p}) => f === "all" || p.status === f).map(({p, i}) => `
           <article class="pcard" id="${esc(p.id)}">
-            <div class="ph">${photo(p.photo, p.alt, i + 3)}</div>
+            ${galSet(p.id, p.photo, p.alt, p.gallery).length ? `<div class="ph zoomable" ${zoom(p.id, 0, "Open photos: " + p.title)}>${photo(p.photo, p.alt, i + 3)}</div>` : `<div class="ph">${photo(p.photo, p.alt, i + 3)}</div>`}
             <div class="tx">
               <h3>${esc(p.title)}</h3>
               <div class="meta"><span class="pill ${p.status === "Ongoing" ? "on" : ""}">${esc(p.status)}</span>${p.period ? `<span class="pill">${esc(p.period)}</span>` : ""}${p.place ? `<span class="pill">${esc(p.place)}</span>` : ""}</div>
               <p>${esc(p.summary)}</p>
               ${p.funder ? `<p class="note" style="margin-top:-6px">Supported by ${esc(p.funder)}</p>` : ""}
               <div class="cols"><div><h4>Objectives</h4>${list(p.objectives)}</div><div><h4>Activities</h4>${list(p.activities)}</div><div><h4>Achievements</h4>${list(p.achievements)}</div></div>
+              ${strip(p.id, p.title)}
             </div>
           </article>`).join("") || `<p>No projects in this list yet.</p>`;
       };
@@ -90,9 +100,10 @@
     }
     if ($("sessList")) $("sessList").innerHTML = [...SESSIONS].sort((a, b) => String(b.date).localeCompare(String(a.date))).map((s, i) => `
       <article class="scard" id="${esc(s.id)}" style="scroll-margin-top:90px">
-        <div class="ph">${photo(s.photo, s.alt, i + 11)}</div>
+        ${galSet(s.id, s.photo, s.alt, s.gallery).length ? `<div class="ph zoomable" ${zoom(s.id, 0, "Open photos: " + s.title)}>${photo(s.photo, s.alt, i + 11)}</div>` : `<div class="ph">${photo(s.photo, s.alt, i + 11)}</div>`}
         <div class="tx"><h3>${esc(s.title)}</h3><p>${esc(s.description)}</p>
           <dl><dt>Date</dt><dd>${esc(fmt(s.date))}</dd><dt>Where</dt><dd>${esc(s.place)}</dd><dt>For</dt><dd>${esc(s.audience)}</dd><dt>With</dt><dd>${esc(s.partner)}</dd></dl>
+          ${strip(s.id, s.title)}
         </div>
       </article>`).join("");
 
@@ -109,6 +120,23 @@
       const groups = [...new Set(PARTNERS.map(p => p.group || "Partners"))];
       $("partnerGroups").innerHTML = groups.map(g => { const items = PARTNERS.filter(p => (p.group || "Partners") === g);
         return `<div class="group"><h2>${esc(g)}</h2><p>${items.length} organisation${items.length === 1 ? "" : "s"}</p><div class="pgrid">${items.map(card).join("")}</div></div>`; }).join("");
+    }
+
+    if (Object.keys(GAL).length) {
+      const box = document.createElement("dialog");
+      box.className = "lb"; box.setAttribute("aria-label", "Photo viewer");
+      box.innerHTML = '<figure><img alt=""><figcaption></figcaption></figure><button class="lbx" type="button" aria-label="Close">&times;</button><button class="lbp" type="button" aria-label="Previous photo">&#8249;</button><button class="lbn" type="button" aria-label="Next photo">&#8250;</button><p class="lbc"></p>';
+      document.body.appendChild(box);
+      let set = [], at = 0;
+      const show = k => { at = (k + set.length) % set.length; const x = set[at];
+        box.querySelector("img").src = x.src; box.querySelector("img").alt = x.cap; box.querySelector("figcaption").textContent = x.cap;
+        box.querySelector(".lbc").textContent = set.length > 1 ? `${at + 1} / ${set.length}` : "";
+        box.querySelectorAll(".lbp,.lbn").forEach(b => b.hidden = set.length < 2); };
+      const open = el => { set = GAL[el.dataset.lb] || []; if (!set.length) return; show(Number(el.dataset.i) || 0); if (!box.open) { try { box.showModal(); } catch (e) { box.setAttribute("open", ""); } } };
+      document.addEventListener("click", e => { const el = e.target.closest("[data-lb]"); if (el) open(el); });
+      document.addEventListener("keydown", e => { const el = e.target.closest?.("[data-lb]"); if (el && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); open(el); } });
+      box.addEventListener("click", e => { if (e.target === box || e.target.closest(".lbx")) box.close(); else if (e.target.closest(".lbp")) show(at - 1); else if (e.target.closest(".lbn")) show(at + 1); });
+      box.addEventListener("keydown", e => { if (e.key === "ArrowLeft") show(at - 1); if (e.key === "ArrowRight") show(at + 1); });
     }
 
     if (location.hash.length > 1) { const t = document.getElementById(decodeURIComponent(location.hash.slice(1))); if (t) setTimeout(() => t.scrollIntoView(), 60); }

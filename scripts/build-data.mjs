@@ -13,7 +13,16 @@ const read = type => {
   return fs.readdirSync(dir).filter(f => f.endsWith(".json")).map(f => {
     try { return { id: f.slice(0, -5), ...JSON.parse(fs.readFileSync(path.join(dir, f), "utf8")) }; }
     catch (e) { console.error(`Skipping ${type}/${f}: ${e.message}`); return null; }
-  }).filter(Boolean).filter(e => e.draft !== true);
+  }).filter(Boolean).filter(e => e.hidden !== true && e.draft !== true).map(flatten);
+};
+// The editor groups some fields into sections (e.g. "text"); the website reads them flat.
+const SECTIONS = ["text"];
+const flatten = e => {
+  const out = { ...e };
+  for (const k of SECTIONS) if (out[k] && typeof out[k] === "object" && !Array.isArray(out[k])) { Object.assign(out, out[k]); delete out[k]; }
+  delete out.hidden;
+  out.gallery = Array.isArray(out.gallery) ? out.gallery.filter(g => g && g.image) : [];
+  return out;
 };
 const desc = k => (a, b) => String(b[k] ?? "").localeCompare(String(a[k] ?? ""));
 const byOrder = (a, b) => (Number(a.order) || 999) - (Number(b.order) || 999) || String(a.name).localeCompare(String(b.name));

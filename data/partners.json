@@ -10,7 +10,8 @@
       "projects": [
         "hounna-hona"
       ],
-      "sessions": []
+      "sessions": [],
+      "gallery": []
     },
     {
       "id": "womens-empowerment-support-association-kfeir",
@@ -22,7 +23,8 @@
       "projects": [
         "treasures-of-hermon"
       ],
-      "sessions": []
+      "sessions": [],
+      "gallery": []
     },
     {
       "id": "mink-el-hayet-association-mimes",
@@ -34,7 +36,8 @@
       "projects": [
         "treasures-of-hermon"
       ],
-      "sessions": []
+      "sessions": [],
+      "gallery": []
     },
     {
       "id": "under-one-roof-initiative-and-sustainability-association",
@@ -46,7 +49,8 @@
       "projects": [
         "hounna-hona"
       ],
-      "sessions": []
+      "sessions": [],
+      "gallery": []
     },
     {
       "id": "rabita-thakafiya-binnay",
@@ -58,7 +62,8 @@
       "projects": [],
       "sessions": [
         "pfa-children"
-      ]
+      ],
+      "gallery": []
     },
     {
       "id": "lebanese-red-cross",
@@ -70,7 +75,8 @@
       "projects": [],
       "sessions": [
         "first-aid"
-      ]
+      ],
+      "gallery": []
     },
     {
       "id": "right-to-play",
@@ -82,7 +88,8 @@
       "projects": [],
       "sessions": [
         "pfa-children"
-      ]
+      ],
+      "gallery": []
     },
     {
       "id": "syndicate-of-social-workers",
@@ -94,7 +101,8 @@
       "projects": [],
       "sessions": [
         "psea"
-      ]
+      ],
+      "gallery": []
     }
   ]
 }

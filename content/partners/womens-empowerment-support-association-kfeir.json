@@ -7,5 +7,6 @@
   "projects": [
     "treasures-of-hermon"
   ],
-  "sessions": []
+  "sessions": [],
+  "hidden": false
 }

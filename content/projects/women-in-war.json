@@ -5,22 +5,35 @@
   "period": "2025 – present",
   "place": "Hasbaya region and Hebbariyeh",
   "funder": "Mediterranean Women's Fund",
+  "hidden": false,
   "photo": "/img/uploads/art-therapy.jpg",
   "alt": "Women at an art therapy workshop",
-  "summary": "Support for women facing war and displacement: wellbeing, practical skills, solidarity visits and a community library.",
-  "objectives": [
-    "Support women's mental health and resilience",
-    "Equip women with life-saving skills",
-    "Keep cultural spaces open for families"
-  ],
-  "activities": [
-    "Art therapy workshops with Dr. Dalal Halabi",
-    "First aid training with the Lebanese Red Cross",
-    "Library activities and Library Summer",
-    "Field visits to reception centres in Kfeir, Ain Qinia, Hasbaya and Ain Jarfa"
-  ],
-  "achievements": [
-    "Closing event in Hebbariyeh, October 2025",
-    "Eid and Mother's Day solidarity visits to displaced women, March 2026"
+  "text": {
+    "summary": "Support for women facing war and displacement: wellbeing, practical skills, solidarity visits and a community library.",
+    "objectives": [
+      "Support women's mental health and resilience",
+      "Equip women with life-saving skills",
+      "Keep cultural spaces open for families"
+    ],
+    "activities": [
+      "Art therapy workshops with Dr. Dalal Halabi",
+      "First aid training with the Lebanese Red Cross",
+      "Library activities and Library Summer",
+      "Field visits to reception centres in Kfeir, Ain Qinia, Hasbaya and Ain Jarfa"
+    ],
+    "achievements": [
+      "Closing event in Hebbariyeh, October 2025",
+      "Eid and Mother's Day solidarity visits to displaced women, March 2026"
+    ]
+  },
+  "gallery": [
+    {
+      "image": "/img/uploads/first-aid.jpg",
+      "caption": "First aid training with the Lebanese Red Cross, October 2025"
+    },
+    {
+      "image": "/img/uploads/eid-sweets.jpg",
+      "caption": "Eid and Mother's Day sweets for displaced women, March 2026"
+    }
   ]
 }

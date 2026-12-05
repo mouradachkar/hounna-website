@@ -8,5 +8,6 @@
   "projects": [
     "empower-her-journey"
   ],
-  "sessions": []
+  "sessions": [],
+  "hidden": false
 }

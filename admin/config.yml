@@ -1,6 +1,7 @@
 # Hounna Lil Tamkeen: website editor settings (Sveltia CMS)
 # Until the Cloudflare login helper exists, sign in with "Sign In with Token"
-# (a GitHub fine-grained token for this repository, Contents: Read and write).
+# (a GitHub fine-grained token for this repository with Contents and Pull requests: Read and write).
+# Live previews are defined in admin/preview.js.
 
 backend:
   name: github
@@ -20,8 +21,19 @@ logo:
 site_url: https://practical-aqua-chinchilla.65-86-32-83.cpanel.site   # temporary domain; change when the final domain is ready
 display_url: https://practical-aqua-chinchilla.65-86-32-83.cpanel.site
 
+# Drafts: entries are saved as Draft, moved to In review / Ready, then Published
+publish_mode: editorial_workflow
+
 media_folder: img/uploads
 public_folder: /img/uploads
+media_libraries:
+  default:
+    config:
+      max_file_size: 25000000
+      slugify_filename: true
+      # Photos are shrunk to web size and converted to WebP when uploaded
+      transformations:
+        raster_image: { format: webp, quality: 82, width: 1800, height: 1800 }
 
 slug:
   encoding: ascii
@@ -44,7 +56,7 @@ collections:
     slug: "{{title}}"
     summary: "{{title}}"
     thumbnail: photo
-    editor: { preview: false }
+    table_columns: [title, status, period, funder]
     sortable_fields:
       fields: [start, title]
       default: { field: start, direction: descending }
@@ -58,12 +70,29 @@ collections:
       - { name: period, label: Period shown on the website, widget: string, hint: "e.g. Jan 2027 – Dec 2027" }
       - { name: place, label: Place, widget: string, required: false }
       - { name: funder, label: Supported by, widget: string, required: false }
-      - { name: photo, label: Main photo, widget: image, required: false }
+      - { name: hidden, label: Hide from website, widget: boolean, default: false, hint: "Keeps the project here but takes it off the website." }
+      - { name: photo, label: Main photo, widget: image, required: false, hint: "Shown on the project card and in the list here." }
       - { name: alt, label: Photo description, widget: string, required: false, hint: "What the photo shows, for blind visitors and Google." }
-      - { name: summary, label: Summary, widget: text }
-      - { name: objectives, label: Objectives, widget: list, field: { name: item, label: Objective, widget: string } }
-      - { name: activities, label: Activities, widget: list, field: { name: item, label: Activity, widget: string } }
-      - { name: achievements, label: Achievements, widget: list, required: false, field: { name: item, label: Achievement, widget: string } }
+      - name: text
+        label: Project text
+        widget: object
+        collapsed: false
+        fields:
+          - { name: summary, label: Summary, widget: text }
+          - { name: objectives, label: Objectives, widget: list, field: { name: item, label: Objective, widget: string } }
+          - { name: activities, label: Activities, widget: list, field: { name: item, label: Activity, widget: string } }
+          - { name: achievements, label: Achievements, widget: list, required: false, field: { name: item, label: Achievement, widget: string } }
+      - name: gallery
+        label: Photo gallery
+        label_singular: Photo
+        widget: list
+        required: false
+        collapsed: true
+        summary: "{{fields.caption}}"
+        hint: "Extra photos, shown as small pictures under the project that open full screen."
+        fields:
+          - { name: image, label: Photo, widget: image }
+          - { name: caption, label: Caption, widget: string, required: false }
 
   # ------------------------------------------------------- Awareness sessions
   - name: sessions
@@ -80,7 +109,7 @@ collections:
     slug: "{{title}}"
     summary: "{{title}}"
     thumbnail: photo
-    editor: { preview: false }
+    table_columns: [title, date, place]
     sortable_fields:
       fields: [date, title]
       default: { field: date, direction: descending }
@@ -92,9 +121,20 @@ collections:
       - { name: place, label: Place, widget: string }
       - { name: audience, label: Who it was for, widget: string }
       - { name: partner, label: With (trainer or partner), widget: string, required: false }
+      - { name: hidden, label: Hide from website, widget: boolean, default: false }
       - { name: description, label: Description, widget: text }
-      - { name: photo, label: Photo, widget: image, required: false }
+      - { name: photo, label: Main photo, widget: image, required: false }
       - { name: alt, label: Photo description, widget: string, required: false }
+      - name: gallery
+        label: Photo gallery
+        label_singular: Photo
+        widget: list
+        required: false
+        collapsed: true
+        summary: "{{fields.caption}}"
+        fields:
+          - { name: image, label: Photo, widget: image }
+          - { name: caption, label: Caption, widget: string, required: false }
 
   # ------------------------------------------------------------------ Donors
   - name: donors
@@ -111,12 +151,13 @@ collections:
     slug: "{{name}}"
     summary: "{{name}}"
     thumbnail: logo
-    editor: { preview: false }
+    table_columns: [name, years, order]
     sortable_fields:
       fields: [order, name]
       default: { field: order, direction: ascending }
     fields:
       - { name: name, label: Name, widget: string }
+      - { name: hidden, label: Hide from website, widget: boolean, default: false }
       - { name: other_name, label: Other name, widget: string, required: false, hint: "e.g. the name in French or Arabic" }
       - { name: order, label: Position on the page, widget: number, value_type: int, default: 50, hint: "Lower numbers show first." }
       - { name: years, label: Years of support, widget: string, required: false, hint: "e.g. 2024 – 2026" }
@@ -140,7 +181,7 @@ collections:
     slug: "{{name}}"
     summary: "{{name}}"
     thumbnail: logo
-    editor: { preview: false }
+    table_columns: [name, group, order]
     sortable_fields:
       fields: [order, name]
       default: { field: order, direction: ascending }
@@ -150,6 +191,7 @@ collections:
     fields:
       - { name: name, label: Name, widget: string }
       - { name: group, label: Group, widget: select, options: ["Local associations", "Training and technical partners"] }
+      - { name: hidden, label: Hide from website, widget: boolean, default: false }
       - { name: order, label: Position in its group, widget: number, value_type: int, default: 50, hint: "Lower numbers show first." }
       - { name: description, label: Description, widget: text }
       - { name: logo, label: Logo, widget: image, required: false }

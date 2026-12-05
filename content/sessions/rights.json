@@ -4,7 +4,9 @@
   "place": "Al Khalwat",
   "audience": "Women and young women",
   "partner": "Legal expert Jumana Merhi, Equality Now",
+  "hidden": false,
   "description": "Women's rights under Lebanese law, including personal status laws, and how to claim them.",
   "photo": "/img/uploads/rights-training.jpg",
-  "alt": "Participants at the women's rights training"
+  "alt": "Participants at the women's rights training",
+  "gallery": []
 }

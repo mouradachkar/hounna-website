@@ -13,7 +13,8 @@
         "women-in-war",
         "hounna-hona"
       ],
-      "sessions": []
+      "sessions": [],
+      "gallery": []
     },
     {
       "id": "al-madad-foundation",
@@ -26,7 +27,8 @@
       "projects": [
         "empower-her-journey"
       ],
-      "sessions": []
+      "sessions": [],
+      "gallery": []
     },
     {
       "id": "urgent-action-fund-for-feminist-activism",
@@ -42,7 +44,8 @@
       ],
       "sessions": [
         "art-psychosocial"
-      ]
+      ],
+      "gallery": []
     },
     {
       "id": "unicef",
@@ -55,7 +58,8 @@
       "projects": [],
       "sessions": [
         "psea"
-      ]
+      ],
+      "gallery": []
     },
     {
       "id": "equality-now",
@@ -68,7 +72,8 @@
       "projects": [],
       "sessions": [
         "rights"
-      ]
+      ],
+      "gallery": []
     },
     {
       "id": "friends-and-supporters-of-hounna",
@@ -81,7 +86,8 @@
       "projects": [
         "hounna-hona"
       ],
-      "sessions": []
+      "sessions": [],
+      "gallery": []
     }
   ]
 }
