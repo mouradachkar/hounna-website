@@ -26,6 +26,8 @@
       font: 15px/1.35 Figtree, system-ui, sans-serif; overflow-y: auto;
     }
     html.hb-on .sui.app-shell { left: var(--hb-w) !important; width: calc(100% - var(--hb-w)) !important; }
+    /* the entry editor opens as its own full-screen layer: keep it beside the menu too */
+    html.hb-on .content-editor[aria-label="Content Editor"] { left: var(--hb-w) !important; right: 0 !important; width: auto !important; }
     #hb a, #hb a:hover { text-decoration: none !important; }
     .hb-brand { display: flex; align-items: center; gap: 12px; color: #fbeef8; text-decoration: none; padding: 4px 8px 18px; margin-bottom: 6px; border-bottom: 1px solid rgba(251,238,248,.16); }
     .hb-brand img { width: 52px; height: 52px; border-radius: 12px; flex: none; }
@@ -52,6 +54,7 @@
     @media (max-width: 800px) {
       html.hb-on #hb { display: none; }
       html.hb-on .sui.app-shell { left: 0 !important; width: 100% !important; }
+      html.hb-on .content-editor[aria-label="Content Editor"] { left: 0 !important; }
       html.hb-on [aria-label="Content Library"] > .resizable-pane-group > .resizable-pane:first-child { display: block !important; }
       html.hb-on [aria-label="Content Library"] > .resizable-pane-group > .resizable-pane:last-child { flex: 0 1 auto !important; }
       html.hb-on .toolbar.primary :is([aria-label="Contents"], [aria-label="Assets"], [aria-label="Editorial Workflow"]) { display: inline-flex !important; }
