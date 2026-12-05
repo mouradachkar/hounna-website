@@ -8,7 +8,7 @@
   <link rel="icon" href="logo.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Tajawal:wght@700&display=swap" rel="stylesheet">
   <style>
     /* Hounna colours and type for the editor (Sveltia CMS theme variables) */
     :root:root {
@@ -26,10 +26,12 @@
       font: 15px/1.35 Figtree, system-ui, sans-serif; overflow-y: auto;
     }
     html.hb-on .sui.app-shell { left: var(--hb-w) !important; width: calc(100% - var(--hb-w)) !important; }
+    #hb a, #hb a:hover { text-decoration: none !important; }
     .hb-brand { display: flex; align-items: center; gap: 12px; color: #fbeef8; text-decoration: none; padding: 4px 8px 18px; margin-bottom: 6px; border-bottom: 1px solid rgba(251,238,248,.16); }
     .hb-brand img { width: 52px; height: 52px; border-radius: 12px; flex: none; }
     .hb-brand b { display: block; font: 600 22px/1.1 Figtree, system-ui, sans-serif; letter-spacing: -.01em; }
     .hb-brand small { display: block; font-size: 12.5px; color: #e6c9df; margin-top: 3px; }
+    .hb-brand .hb-ar { font: 700 14px/1.2 Tajawal, Figtree, sans-serif; color: #f3a6c9; margin-top: 4px; }
     .hb-head { margin: 16px 10px 6px; font-size: 12.5px; font-weight: 600; color: #cdb2c8; }
     .hb-link { display: flex; align-items: center; gap: 12px; min-height: 44px; padding: 8px 12px; border-radius: 10px; color: #fbeef8; text-decoration: none; font-weight: 500; }
     .hb-link .material-symbols-outlined { font-size: 22px; color: #e6c9df; }
@@ -43,6 +45,7 @@
     /* the editor's own section list and top icons repeat this menu, so hide them */
     html.hb-on [aria-label="Content Library"] > .resizable-pane-group > .resizable-pane:first-child,
     html.hb-on [aria-label="Content Library"] > .resizable-pane-group > .resizable-handle { display: none !important; }
+    html.hb-on [aria-label="Content Library"] > .resizable-pane-group > .resizable-pane:last-child { flex: 1 1 100% !important; }
     html.hb-on .toolbar.primary :is([aria-label="Visit Live Site"], [aria-label="Contents"], [aria-label="Assets"], [aria-label="Editorial Workflow"]) { display: none !important; }
 
     /* on phones the editor keeps its own navigation */
@@ -50,6 +53,7 @@
       html.hb-on #hb { display: none; }
       html.hb-on .sui.app-shell { left: 0 !important; width: 100% !important; }
       html.hb-on [aria-label="Content Library"] > .resizable-pane-group > .resizable-pane:first-child { display: block !important; }
+      html.hb-on [aria-label="Content Library"] > .resizable-pane-group > .resizable-pane:last-child { flex: 0 1 auto !important; }
       html.hb-on .toolbar.primary :is([aria-label="Contents"], [aria-label="Assets"], [aria-label="Editorial Workflow"]) { display: inline-flex !important; }
     }
   </style>
@@ -60,6 +64,6 @@
   <!-- Live previews that use the website's own design -->
   <script src="preview.js?v=1" type="module"></script>
   <!-- Hounna side menu -->
-  <script src="menu.js?v=1" type="module"></script>
+  <script src="menu.js?v=2" type="module"></script>
 </body>
 </html>

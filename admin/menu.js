@@ -22,7 +22,7 @@ nav.setAttribute("aria-label", "Hounna website sections");
 nav.innerHTML = `
   <a class="hb-brand" href="#/collections/projects">
     <img src="logo.svg" alt="">
-    <span><b>Hounna</b><small>هنّ للتمكين · Website editor</small></span>
+    <span><b>Hounna</b><small class="hb-ar" lang="ar" dir="rtl">هنّ للتمكين</small><small>Website editor</small></span>
   </a>
   <p class="hb-head">Content</p>
   ${SECTIONS.map(link).join("")}
