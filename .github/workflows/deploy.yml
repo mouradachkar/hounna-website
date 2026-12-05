@@ -1,10 +1,8 @@
-# Uploads the website to HostArmada every time something changes on the main branch,
-# including every "Publish" from the website editor.
+# FTP upload to HostArmada. Paused: the server refuses FTP connections from GitHub,
+# and the same cPanel account hosts another website. Runs only when started by hand.
 name: Publish website
 
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
 
 concurrency:
