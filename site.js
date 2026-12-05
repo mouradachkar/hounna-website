@@ -1,5 +1,6 @@
 /* Hounna Lil Tamkeen: shared script for every page.
-   The words and photos live in the content/ folder and are edited from /admin.
+   The words and photos live in the content/ folder and are edited from /admin;
+   data/ is rebuilt from content/ automatically after every save.
    This file only reads them and draws the pages. */
 {
   const $ = id => document.getElementById(id);
@@ -50,8 +51,9 @@
   }
 
   /* load the content files, then draw */
-  const load = n => fetch(`content/${n}.json`, { cache: "no-cache" }).then(r => { if (!r.ok) throw new Error(n); return r.json(); });
-  Promise.all(["settings","areas","projects","sessions","donors","partners"].map(load))
+  /* content/ holds what the editor writes; data/ holds the combined lists built from it */
+  const load = f => fetch(f, { cache: "no-cache" }).then(r => { if (!r.ok) throw new Error(f); return r.json(); });
+  Promise.all(["content/settings.json","content/areas.json","data/projects.json","data/sessions.json","data/donors.json","data/partners.json"].map(load))
     .then(([SITE, a, p, s, d, pa]) => draw(SITE || {}, arr(a.areas), arr(p.projects), arr(s.sessions), arr(d.donors), arr(pa.partners)))
     .catch(() => document.querySelectorAll("[data-needs-content]").forEach(el => { el.innerHTML = '<p class="note">This section could not load. Please refresh the page.</p>'; }));
 

@@ -7,9 +7,9 @@
       "place": "Hounna Centre, Al Khalwat",
       "audience": "Women from the Hasbaya region",
       "partner": "Lebanese Red Cross, with the Mediterranean Women's Fund",
-      "photo": "img/first-aid.jpg",
-      "alt": "Lebanese Red Cross trainer leading a first aid session",
-      "description": "Practical first aid skills for women, delivered with the Lebanese Red Cross."
+      "description": "Practical first aid skills for women, delivered with the Lebanese Red Cross.",
+      "photo": "/img/uploads/first-aid.jpg",
+      "alt": "Lebanese Red Cross trainer leading a first aid session"
     },
     {
       "id": "art-therapy",
@@ -18,8 +18,9 @@
       "place": "Al Khalwat",
       "audience": "Women",
       "partner": "Dr. Dalal Halabi, Mediterranean Women's Fund",
+      "description": "A safe, creative space for self-discovery and emotional healing through art.",
       "photo": "",
-      "description": "A safe, creative space for self-discovery and emotional healing through art."
+      "alt": ""
     },
     {
       "id": "rights",
@@ -28,9 +29,9 @@
       "place": "Al Khalwat",
       "audience": "Women and young women",
       "partner": "Legal expert Jumana Merhi, Equality Now",
-      "photo": "img/rights-training.jpg",
-      "alt": "Participants at the women's rights training",
-      "description": "Women's rights under Lebanese law, including personal status laws, and how to claim them."
+      "description": "Women's rights under Lebanese law, including personal status laws, and how to claim them.",
+      "photo": "/img/uploads/rights-training.jpg",
+      "alt": "Participants at the women's rights training"
     },
     {
       "id": "psea",
@@ -39,8 +40,9 @@
       "place": "Hounna Centre, Al Khalwat",
       "audience": "12 women trainees, then displaced families in Hasbaya",
       "partner": "UNICEF and the Syndicate of Social Workers",
+      "description": "Training on dignified services and protection mechanisms against violence, exploitation and abuse.",
       "photo": "",
-      "description": "Training on dignified services and protection mechanisms against violence, exploitation and abuse."
+      "alt": ""
     },
     {
       "id": "art-psychosocial",
@@ -49,8 +51,9 @@
       "place": "Kfeir Secondary School shelter",
       "audience": "Displaced women, with activities for their children",
       "partner": "Urgent Action Fund for Feminist Activism",
+      "description": "Restoring hope after trauma, encouraging emotional expression and building resilience.",
       "photo": "",
-      "description": "Restoring hope after trauma, encouraging emotional expression and building resilience."
+      "alt": ""
     },
     {
       "id": "pfa-children",
@@ -59,8 +62,9 @@
       "place": "Al Binnay",
       "audience": "Hounna volunteers and volunteers from host schools",
       "partner": "Right to Play; venue by Rabita Thakafiya",
+      "description": "Two-day training on psychological first aid and psychosocial support for displaced children.",
       "photo": "",
-      "description": "Two-day training on psychological first aid and psychosocial support for displaced children."
+      "alt": ""
     }
   ]
 }

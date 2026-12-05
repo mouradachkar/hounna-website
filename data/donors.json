@@ -1,10 +1,13 @@
 {
   "donors": [
     {
+      "id": "mediterranean-womens-fund",
       "name": "Mediterranean Women's Fund",
       "other_name": "Fonds pour les Femmes en Méditerranée",
+      "order": 1,
       "years": "2024 – 2026",
       "description": "A feminist fund supporting women's rights groups around the Mediterranean. It has backed Hounna's emergency response, rural tourism and resilience work.",
+      "logo": "",
       "projects": [
         "treasures-of-hermon",
         "women-in-war",
@@ -13,18 +16,26 @@
       "sessions": []
     },
     {
+      "id": "al-madad-foundation",
       "name": "Al Madad Foundation",
+      "other_name": "",
+      "order": 2,
       "years": "2025 – 2026",
       "description": "Funded Empower Her Journey, including its final phase adapted to the needs of displaced women.",
+      "logo": "",
       "projects": [
         "empower-her-journey"
       ],
       "sessions": []
     },
     {
+      "id": "urgent-action-fund-for-feminist-activism",
       "name": "Urgent Action Fund for Feminist Activism",
+      "other_name": "",
+      "order": 3,
       "years": "2024 – 2025",
       "description": "Supported our psychosocial work during the 2024 war and the documentation of women's testimonies.",
+      "logo": "",
       "projects": [
         "literature-arts",
         "hounna-hona"
@@ -34,27 +45,39 @@
       ]
     },
     {
+      "id": "unicef",
       "name": "UNICEF",
+      "other_name": "",
+      "order": 4,
       "years": "2025",
       "description": "Supported training on dignified services and the prevention of sexual exploitation and abuse.",
+      "logo": "",
       "projects": [],
       "sessions": [
         "psea"
       ]
     },
     {
+      "id": "equality-now",
       "name": "Equality Now",
+      "other_name": "",
+      "order": 5,
       "years": "2025",
       "description": "Supported training on women's human rights in Lebanese legislation.",
+      "logo": "",
       "projects": [],
       "sessions": [
         "rights"
       ]
     },
     {
+      "id": "friends-and-supporters-of-hounna",
       "name": "Friends and supporters of Hounna",
+      "other_name": "",
+      "order": 6,
       "years": "2024 – today",
       "description": "Individual donors in Lebanon and abroad, including Belgium and Germany, whose gifts funded women's care kits during the war.",
+      "logo": "",
       "projects": [
         "hounna-hona"
       ],

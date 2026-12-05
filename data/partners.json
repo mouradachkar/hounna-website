@@ -1,72 +1,96 @@
 {
   "partners": [
     {
-      "group": "Local associations",
+      "id": "cultural-and-sports-association-of-baissour",
       "name": "Cultural and Sports Association of Baissour",
+      "group": "Local associations",
+      "order": 1,
       "description": "Hosted and served displaced families with us during the 2024 war.",
+      "logo": "",
       "projects": [
         "hounna-hona"
       ],
       "sessions": []
     },
     {
-      "group": "Local associations",
+      "id": "womens-empowerment-support-association-kfeir",
       "name": "Women's Empowerment Support Association, Kfeir",
+      "group": "Local associations",
+      "order": 2,
       "description": "Co-implemented Treasures of Hermon in Kfeir.",
+      "logo": "",
       "projects": [
         "treasures-of-hermon"
       ],
       "sessions": []
     },
     {
-      "group": "Local associations",
+      "id": "mink-el-hayet-association-mimes",
       "name": "Mink El Hayet Association, Mimes",
+      "group": "Local associations",
+      "order": 3,
       "description": "Co-implemented Treasures of Hermon in Mimes.",
+      "logo": "",
       "projects": [
         "treasures-of-hermon"
       ],
       "sessions": []
     },
     {
-      "group": "Local associations",
+      "id": "under-one-roof-initiative-and-sustainability-association",
       "name": "Under One Roof initiative and Sustainability Association",
+      "group": "Local associations",
+      "order": 4,
       "description": "Partners in distributing hygiene kits in shelters.",
+      "logo": "",
       "projects": [
         "hounna-hona"
       ],
       "sessions": []
     },
     {
-      "group": "Local associations",
+      "id": "rabita-thakafiya-binnay",
       "name": "Rabita Thakafiya, Binnay",
+      "group": "Local associations",
+      "order": 5,
       "description": "Provided the venue for our training on psychological first aid.",
+      "logo": "",
       "projects": [],
       "sessions": [
         "pfa-children"
       ]
     },
     {
-      "group": "Training and technical partners",
+      "id": "lebanese-red-cross",
       "name": "Lebanese Red Cross",
+      "group": "Training and technical partners",
+      "order": 6,
       "description": "Delivered first aid training for women.",
+      "logo": "",
       "projects": [],
       "sessions": [
         "first-aid"
       ]
     },
     {
-      "group": "Training and technical partners",
+      "id": "right-to-play",
       "name": "Right to Play",
+      "group": "Training and technical partners",
+      "order": 7,
       "description": "Trained our volunteers in psychological first aid for children.",
+      "logo": "",
       "projects": [],
       "sessions": [
         "pfa-children"
       ]
     },
     {
-      "group": "Training and technical partners",
+      "id": "syndicate-of-social-workers",
       "name": "Syndicate of Social Workers",
+      "group": "Training and technical partners",
+      "order": 8,
       "description": "Partner in the protection and PSEA training.",
+      "logo": "",
       "projects": [],
       "sessions": [
         "psea"

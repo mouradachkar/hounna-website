@@ -1,7 +1,8 @@
 # Hounna Lil Tamkeen website
 
 Custom-coded website with a content editor at `/admin` (Sveltia CMS).
-Content lives in `content/*.json`; photos in `img/` and `img/uploads/`.
+Content lives in `content/` (one file per project, session, donor and partner); photos in `img/uploads/`.
+`data/` is rebuilt from `content/` by GitHub after every save (`scripts/build-data.mjs`); do not edit it by hand.
 The server copies every change on the `main` branch within about 5 minutes.
 
 ## Folder map
@@ -10,8 +11,10 @@ The server copies every change on the `main` branch within about 5 minutes.
 |---|---|
 | `index.html`, `our-work.html`, `partners.html`, `donors.html` | The pages |
 | `style.css`, `site.js` | Design and page script (shared by all pages) |
-| `content/` | Projects, sessions, donors, partners, areas, contact details |
-| `img/`, `img/uploads/` | Photos (editor uploads go to `img/uploads/`) |
+| `content/` | Projects, sessions, donors, partners (one file each), areas, contact details |
+| `data/` | Combined lists the pages read, rebuilt automatically |
+| `scripts/`, `.github/workflows/build-data.yml` | The rebuild step |
+| `img/uploads/` | Photos and logos (the editor's media library) |
 | `admin/` | The content editor and its settings (`config.yml`) |
 | `.htaccess`, `robots.txt` | Server settings (HTTPS, caching, hide /admin from Google) |
 

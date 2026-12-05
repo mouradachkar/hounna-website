@@ -1,0 +1,11 @@
+{
+  "name": "Syndicate of Social Workers",
+  "group": "Training and technical partners",
+  "order": 8,
+  "description": "Partner in the protection and PSEA training.",
+  "logo": "",
+  "projects": [],
+  "sessions": [
+    "psea"
+  ]
+}

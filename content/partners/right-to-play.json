@@ -1,0 +1,11 @@
+{
+  "name": "Right to Play",
+  "group": "Training and technical partners",
+  "order": 7,
+  "description": "Trained our volunteers in psychological first aid for children.",
+  "logo": "",
+  "projects": [],
+  "sessions": [
+    "pfa-children"
+  ]
+}

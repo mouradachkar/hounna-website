@@ -1,0 +1,11 @@
+{
+  "name": "Mink El Hayet Association, Mimes",
+  "group": "Local associations",
+  "order": 3,
+  "description": "Co-implemented Treasures of Hermon in Mimes.",
+  "logo": "",
+  "projects": [
+    "treasures-of-hermon"
+  ],
+  "sessions": []
+}

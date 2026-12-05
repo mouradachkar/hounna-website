@@ -1,0 +1,11 @@
+{
+  "name": "Lebanese Red Cross",
+  "group": "Training and technical partners",
+  "order": 6,
+  "description": "Delivered first aid training for women.",
+  "logo": "",
+  "projects": [],
+  "sessions": [
+    "first-aid"
+  ]
+}
