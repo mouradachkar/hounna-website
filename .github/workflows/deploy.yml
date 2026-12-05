@@ -22,7 +22,11 @@ jobs:
         id: dir
         env:
           FTP_DIR: ${{ secrets.FTP_DIR }}
+          FTP_SERVER: ${{ secrets.FTP_SERVER }}
         run: |
+          h="${FTP_SERVER#*://}"; h="${h%%/*}"; h="${h%%:*}"; h="$(echo "$h" | tr -d '[:space:]')"
+          echo "::add-mask::$h"
+          echo "host=$h" >> "$GITHUB_OUTPUT"
           d="${FTP_DIR:-./}"
           case "$d" in */) ;; *) d="$d/" ;; esac
           echo "path=$d" >> "$GITHUB_OUTPUT"
@@ -30,7 +34,7 @@ jobs:
       - name: Upload to HostArmada
         uses: SamKirkland/FTP-Deploy-Action@v4.3.5
         with:
-          server: ${{ secrets.FTP_SERVER }}
+          server: ${{ steps.dir.outputs.host }}
           username: ${{ secrets.FTP_USERNAME }}
           password: ${{ secrets.FTP_PASSWORD }}
           server-dir: ${{ steps.dir.outputs.path }}
