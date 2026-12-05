@@ -14,6 +14,43 @@
     :root:root {
       --sui-base-hue: 318;
       --sui-font-family-default: Figtree, system-ui, sans-serif;
+      --hb-w: 250px;
+    }
+
+    /* Hounna side menu (admin/menu.js): always open, logo on top */
+    #hb { display: none; }
+    html.hb-on #hb {
+      display: flex; flex-direction: column; gap: 2px;
+      position: fixed; inset: 0 auto 0 0; width: var(--hb-w); z-index: 50;
+      background: #3d1a3a; color: #fbeef8; padding: 18px 12px 16px;
+      font: 15px/1.35 Figtree, system-ui, sans-serif; overflow-y: auto;
+    }
+    html.hb-on .sui.app-shell { left: var(--hb-w) !important; width: calc(100% - var(--hb-w)) !important; }
+    .hb-brand { display: flex; align-items: center; gap: 12px; color: #fbeef8; text-decoration: none; padding: 4px 8px 18px; margin-bottom: 6px; border-bottom: 1px solid rgba(251,238,248,.16); }
+    .hb-brand img { width: 52px; height: 52px; border-radius: 12px; flex: none; }
+    .hb-brand b { display: block; font: 600 22px/1.1 Figtree, system-ui, sans-serif; letter-spacing: -.01em; }
+    .hb-brand small { display: block; font-size: 12.5px; color: #e6c9df; margin-top: 3px; }
+    .hb-head { margin: 16px 10px 6px; font-size: 12.5px; font-weight: 600; color: #cdb2c8; }
+    .hb-link { display: flex; align-items: center; gap: 12px; min-height: 44px; padding: 8px 12px; border-radius: 10px; color: #fbeef8; text-decoration: none; font-weight: 500; }
+    .hb-link .material-symbols-outlined { font-size: 22px; color: #e6c9df; }
+    .hb-link:hover { background: rgba(251,238,248,.1); }
+    .hb-link.on { background: #fbeef8; color: #3d1a3a; font-weight: 700; }
+    .hb-link.on .material-symbols-outlined { color: #b8326f; }
+    .hb-link:focus-visible { outline: 3px solid #ff7fb4; outline-offset: 2px; }
+    .hb-site { margin-top: auto; border: 1px solid rgba(251,238,248,.25); }
+    .hb-foot { margin: 12px 10px 0; font-size: 12.5px; color: #cdb2c8; }
+
+    /* the editor's own section list and top icons repeat this menu, so hide them */
+    html.hb-on [aria-label="Content Library"] > .resizable-pane-group > .resizable-pane:first-child,
+    html.hb-on [aria-label="Content Library"] > .resizable-pane-group > .resizable-handle { display: none !important; }
+    html.hb-on .toolbar.primary :is([aria-label="Visit Live Site"], [aria-label="Contents"], [aria-label="Assets"], [aria-label="Editorial Workflow"]) { display: none !important; }
+
+    /* on phones the editor keeps its own navigation */
+    @media (max-width: 800px) {
+      html.hb-on #hb { display: none; }
+      html.hb-on .sui.app-shell { left: 0 !important; width: 100% !important; }
+      html.hb-on [aria-label="Content Library"] > .resizable-pane-group > .resizable-pane:first-child { display: block !important; }
+      html.hb-on .toolbar.primary :is([aria-label="Contents"], [aria-label="Assets"], [aria-label="Editorial Workflow"]) { display: inline-flex !important; }
     }
   </style>
 </head>
@@ -22,5 +59,7 @@
   <script src="https://unpkg.com/@sveltia/cms@0.270.1/dist/sveltia-cms.js" type="module"></script>
   <!-- Live previews that use the website's own design -->
   <script src="preview.js?v=1" type="module"></script>
+  <!-- Hounna side menu -->
+  <script src="menu.js?v=1" type="module"></script>
 </body>
 </html>
